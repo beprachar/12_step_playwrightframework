@@ -1,0 +1,11 @@
+# The test runner
+pytest>=7.4.0
+
+# Connects pytest with Playwright
+pytest-playwright>=0.4.4
+
+# The browser robot
+playwright>=1.44.0
+
+# YAML file reader
+pyyaml>=6.0

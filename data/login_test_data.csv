@@ -1,0 +1,6 @@
+username,password,expected_result,expected_message
+tomsmith,SuperSecretPassword!,success,You logged into a secure area!
+invaliduser,SuperSecretPassword!,failure,Your username is invalid!
+tomsmith,wrongpassword,failure,Your password is invalid!
+,SuperSecretPassword!,failure,Your username is invalid!
+tomsmith,,failure,Your password is invalid!

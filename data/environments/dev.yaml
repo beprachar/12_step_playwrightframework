@@ -1,0 +1,13 @@
+# ============================================
+# DEV Environment Configuration
+# ============================================
+
+environment: "dev"
+base_url: "https://the-internet.herokuapp.com"
+
+browser:
+  headless: false
+  slow_mo: 500
+
+timeouts:
+  default: 30000

@@ -1,0 +1,17 @@
+# ============================================
+# Configuration File
+# ============================================
+# Change settings here - no Python editing needed!
+
+# Base URL of the application
+base_url: "https://the-internet.herokuapp.com"
+
+# Browser settings
+browser:
+  type: "chromium"
+  headless: false
+  slow_mo: 500
+
+# Timeout settings (milliseconds)
+timeouts:
+  default: 30000
